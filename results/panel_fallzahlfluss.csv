@@ -1,0 +1,5 @@
+stage,n_obs,n_countries,n_2000,n_2010,n_2020
+all_country_years,555,197,179,179,197
+complete_common_variables,417,153,119,146,152
+complete_and_age5,365,150,107,132,126
+main_age5,342,127,102,126,114
